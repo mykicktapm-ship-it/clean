@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cookie &amp; Cache Cleaner</string>
+    <string name="dashboard_title">Очистка Кэша и Куки</string>
+    <string name="scan_button">Запустить Сканирование</string>
+    <string name="clean_button">Очистить Выбранное</string>
+    <string name="browser_tab">Приватный Браузер</string>
+    <string name="history_tab">История Очистки</string>
+</resources>
